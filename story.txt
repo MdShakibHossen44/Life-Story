@@ -6,4 +6,5 @@
 6 My major is Software Engineering
 7 I am a web developer
 8 I am single
-9 My father is a head teacher
+9 My father is a head 
+10 My mother is housewife
